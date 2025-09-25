@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  font-weight: bold;
+  color: #00fd00;
+  
+  margin: 250px;
+  padding: 0;
+
+  background-image: url('navio\ guerra.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+#boards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px;
+}
+
+.board-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board-container h2 {
+  margin-bottom: 10px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, 40px);
+  grid-template-rows: repeat(5, 40px);
+  gap: 3px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background-color: #87ceeb;
+  border: 1px solid #333;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.cell.hit-player {
+  background-color: #ff6347; /* vermelho */
+  color: white;
+}
+
+.cell.hit-computer {
+  background-color: #ff6347; /* vermelho */
+  color: white;
+}
+
+.cell.miss {
+  background-color: #eee;
+  cursor: default;
+}
+
+.cell.ship {
+  background-color: #228b22; /* verde escuro */
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#status {
+  font-size: 18px;
+  margin-top: 20px;
+  min-height: 24px;
+}
